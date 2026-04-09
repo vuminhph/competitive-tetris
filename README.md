@@ -1,6 +1,10 @@
 # Competitive Tetris
 
+[![CI](https://github.com/YOUR_GITHUB_USERNAME/competitive-tetris/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_GITHUB_USERNAME/competitive-tetris/actions)
+
 Course-scale **client–server** Tetris duel: authoritative game simulation, thin Macroquad clients, optional **HTTP hub** (lobby, challenges, SQLite rankings, tournaments). Built for **CSS 553 — Software Architecture** (University of Washington).
+
+After you push to GitHub, replace `YOUR_GITHUB_USERNAME` in this badge URL (or remove the badge line).
 
 ## Features
 
@@ -66,6 +70,27 @@ cargo clippy --workspace --all-targets -- -D warnings
 
 - [Project development & runbook](docs/PROJECT_DEVELOPMENT.md)
 - [Implementation drift](docs/IMPLEMENTATION_DRIFT.md) — intentional deviations from the original architecture sketch.
+
+## Publishing to GitHub
+
+This folder is a **standalone Git repository** (not the same as a dotfiles repo in your home directory). Initial commit is on branch **`main`**.
+
+**Option A — GitHub CLI** (`gh`):
+
+```bash
+cd "/path/to/HW1 - Competitive Tetris"
+gh auth login
+gh repo create competitive-tetris --public --source=. --remote=origin --push
+```
+
+Pick another repo name if `competitive-tetris` is taken. Then fix the CI badge at the top of this README.
+
+**Option B — create empty repo on github.com**, then:
+
+```bash
+git remote add origin https://github.com/YOUR_USER/YOUR_REPO.git
+git push -u origin main
+```
 
 ## License
 
