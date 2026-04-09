@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/tetris_core",
+    "crates/tetris_demo",
+    "crates/tetris_protocol",
+    "crates/tetris_server",
+    "crates/tetris_client",
+    "crates/tetris_hub",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT OR Apache-2.0"
